@@ -50,6 +50,8 @@ jobs:
           ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          MP_ACCESS_TOKEN: ${{ secrets.MP_ACCESS_TOKEN }}
+          MP_WEBHOOK_SECRET: ${{ secrets.MP_WEBHOOK_SECRET }}
         run: bash scripts/rodar.sh
 
   # O agendador do GitHub pula muitas execuções. Cada rodada agenda a próxima pra ~1h depois do início
